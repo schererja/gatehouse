@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "BVvg61/5Pq0=",
+  "success": true,
+  "projectFilePath": "/Users/schererja/src/github.com/schererja/gatehouse/src/Gatehouse.Infrastructure/Gatehouse.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/Users/schererja/.nuget/packages/microsoft.netcore.app.ref/8.0.15/microsoft.netcore.app.ref.8.0.15.nupkg.sha512",
+    "/Users/schererja/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.15/microsoft.aspnetcore.app.ref.8.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
